@@ -1,0 +1,14 @@
+{
+    "name": "reminder/app",
+    "description": "Reminder Application",
+    "type": "project",
+    "require": {
+        "php": ">=8.3",
+        "phpmailer/phpmailer": "^6.10"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
